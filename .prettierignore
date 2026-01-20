@@ -1,0 +1,7 @@
+build/
+node_modules/
+dist/
+*.config.js
+scripts/
+package-lock.json
+
